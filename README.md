@@ -48,6 +48,8 @@ Feche o software do fabricante antes de usar.
 
 Cada item de `buttons` é uma tecla, na ordem física (use `null` para não alterar). São até 3 camadas.
 
+> **Camadas:** os modelos maiores trocam de camada por um botão na lateral. O modelo de 2 teclas (`514c:8851`) **não tem esse botão**, então use só a primeira camada nele.
+
 | Tipo | Exemplos |
 |---|---|
 | Tecla / combinação | `"a"`, `"f13"`, `"ctrl-c"`, `"win-shift-s"`, `"win"` |

@@ -1,0 +1,8 @@
+{
+  "layers": [
+    {
+      "buttons": ["ctrl-shift-m", "win-shift-s"]
+    }
+  ],
+  "led": { "layer": 0, "mode": "backlight blue" }
+}
